@@ -1,0 +1,169 @@
+<!-- === player.html (UPDATED FILE) === -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Details</title>
+    <style>
+        /* General Body and Font Styles */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+        /* Player Header Styles */
+        .player-header {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+            margin-bottom: 20px;
+        }
+        .player-header h1 {
+            margin: 0 0 5px 0;
+            font-size: 2.5em;
+            color: #005a9c;
+        }
+        .player-header h2 {
+            margin: 0;
+            font-size: 1.2em;
+            color: #606770;
+            font-weight: normal;
+        }
+        /* Info and Stats Section Styles */
+        .info-grid, .stats-section {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+            margin-bottom: 20px;
+        }
+        .section-title {
+            font-size: 1.5em;
+            color: #005a9c;
+            border-bottom: 2px solid #e9f5ff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .info-item {
+            font-size: 1.1em;
+        }
+        .info-item .label {
+            font-weight: bold;
+            color: #333;
+            display: block;
+            margin-bottom: 4px;
+        }
+        /* Tab Navigation Styles */
+        .tabs, .sub-tabs {
+            display: flex;
+            border-bottom: 2px solid #ddd;
+            margin-bottom: 20px;
+        }
+        .tab, .sub-tab {
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 1.1em;
+            border-bottom: 3px solid transparent;
+            margin-bottom: -2px;
+        }
+        .tab.active, .sub-tab.active {
+            color: #005a9c;
+            border-bottom-color: #005a9c;
+            font-weight: bold;
+        }
+        /* Stats Table Styles */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+        .stat-card {
+            background-color: #f0f2f5;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .stat-card .value {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #1c1e21;
+        }
+        .stat-card .label {
+            font-size: 0.9em;
+            color: #606770;
+        }
+        /* Back Link */
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 15px;
+            background-color: #005a9c;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Player Header -->
+        <div class="player-header">
+            <h1 id="playerName">Loading...</h1>
+            <h2 id="playerNationality"></h2>
+        </div>
+
+        <!-- Player Info Section -->
+        <div class="info-grid">
+            <div class="info-item"><span class="label">Age</span> <span id="playerAge"></span></div>
+            <div class="info-item"><span class="label">Debut Age</span> <span id="playerDebutAge"></span></div>
+            <div class="info-item"><span class="label">Height</span> <span id="playerHeight"></span></div>
+            <div class="info-item"><span class="label">Jersey Number</span> <span id="playerJersey"></span></div>
+            <div class="info-item"><span class="label">Date of Birth</span> <span id="playerDob"></span></div>
+            <div class="info-item"><span class="label">Birthplace</span> <span id="playerBirthplace"></span></div>
+            <div class="info-item"><span class="label">Teams</span> <span id="playerTeams"></span></div>
+            <div class="info-item"><span class="label">Batting Hand</span> <span id="playerBattingStyle"></span></div>
+            <div class="info-item"><span class="label">Bowling Style</span> <span id="playerBowlingStyle"></span></div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="stats-section">
+            <h3 class="section-title">Career Statistics</h3>
+            <!-- Main Tabs: Batting / Bowling -->
+            <div class="tabs">
+                <div class="tab active" data-tab="batting">Batting</div>
+                <div class="tab" data-tab="bowling">Bowling</div>
+            </div>
+            <!-- Sub Tabs: ODI / Test / T20I / IPL -->
+            <div class="sub-tabs">
+                <div class="sub-tab active" data-format="odi">ODI</div>
+                <div class="sub-tab" data-format="test">Test</div>
+                <div class="sub-tab" data-format="t20i">T20I</div>
+                <div class="sub-tab" data-format="ipl">IPL</div>
+            </div>
+
+            <!-- The grid where stats will be displayed -->
+            <div class="stats-grid" id="statsGrid">
+                <!-- Stats cards will be injected here by JavaScript -->
+            </div>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Search</a>
+    </div>
+
+    <script src="player-details.js"></script>
+</body>
+</html>

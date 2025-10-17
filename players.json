@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Virat Kohli",
+    "dob": "1988-11-05",
+    "debutDate": "2008-08-18",
+    "birthplace": "Delhi, India",
+    "height": "5 ft 9 in",
+    "jerseyNumber": 18,
+    "teams": ["India", "Delhi", "Royal Challengers Bengaluru"],
+    "nationality": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 292, "innings": 280, "runs": 13848, "average": 58.67, "strikeRate": 93.62, "highestScore": "183", "hundreds": 50, "fifties": 72, "sixes": 151, "fours": 1294, "ducks": 16 },
+        "test": { "matches": 113, "innings": 191, "runs": 8848, "average": 49.15, "strikeRate": 55.24, "highestScore": "254*", "hundreds": 29, "fifties": 30, "sixes": 26, "fours": 991, "ducks": 14 },
+        "t20i": { "matches": 117, "innings": 109, "runs": 4037, "average": 51.75, "strikeRate": 138.15, "highestScore": "122*", "hundreds": 1, "fifties": 37, "sixes": 117, "fours": 361, "ducks": 5 },
+        "ipl": { "matches": 252, "innings": 244, "runs": 8004, "average": 38.66, "strikeRate": 131.97, "highestScore": "113", "hundreds": 8, "fifties": 55, "sixes": 272, "fours": 705, "ducks": 10 }
+      },
+      "bowling": {
+        "odi": { "matches": 292, "innings": 48, "wickets": 5, "bestFigure": "1/15", "economy": 6.22, "average": 166.2, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 125 },
+        "test": { "matches": 113, "innings": 11, "wickets": 0, "bestFigure": "-", "economy": 2.25, "average": null, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 1, "avgBowlingSpeed": 125 },
+        "t20i": { "matches": 117, "innings": 13, "wickets": 5, "bestFigure": "1/13", "economy": 8.25, "average": 101.4, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 125 },
+        "ipl": { "matches": 252, "innings": 26, "wickets": 4, "bestFigure": "2/25", "economy": 8.73, "average": 87.25, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 125 }
+      }
+    }
+  },
+  {
+    "name": "Rohit Sharma",
+    "dob": "1987-04-30",
+    "debutDate": "2007-06-23",
+    "birthplace": "Nagpur, India",
+    "height": "5 ft 8 in",
+    "jerseyNumber": 45,
+    "teams": ["India", "Mumbai", "Mumbai Indians"],
+    "nationality": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 262, "innings": 254, "runs": 10709, "average": 49.12, "strikeRate": 91.97, "highestScore": "264", "hundreds": 31, "fifties": 55, "sixes": 323, "fours": 989, "ducks": 16 },
+        "test": { "matches": 59, "innings": 101, "runs": 4137, "average": 45.46, "strikeRate": 59.84, "highestScore": "212", "hundreds": 12, "fifties": 17, "sixes": 84, "fours": 452, "ducks": 7 },
+        "t20i": { "matches": 151, "innings": 143, "runs": 3974, "average": 31.79, "strikeRate": 139.97, "highestScore": "121*", "hundreds": 5, "fifties": 29, "sixes": 190, "fours": 359, "ducks": 12 },
+        "ipl": { "matches": 257, "innings": 252, "runs": 6628, "average": 29.58, "strikeRate": 131.22, "highestScore": "109*", "hundreds": 2, "fifties": 42, "sixes": 278, "fours": 594, "ducks": 17 }
+      },
+      "bowling": {
+        "odi": { "matches": 262, "innings": 84, "wickets": 8, "bestFigure": "2/27", "economy": 5.15, "average": 67.12, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 2, "avgBowlingSpeed": 85 },
+        "test": { "matches": 59, "innings": 13, "wickets": 2, "bestFigure": "1/26", "economy": 3.03, "average": 63.5, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 1, "avgBowlingSpeed": 85 },
+        "t20i": { "matches": 151, "innings": 11, "wickets": 1, "bestFigure": "1/22", "economy": 8.8, "average": 88.0, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 85 },
+        "ipl": { "matches": 257, "innings": 33, "wickets": 15, "bestFigure": "4/6", "economy": 7.67, "average": 30.0, "fiveWicketHauls": 0, "threeWicketHauls": 1, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 85 }
+      }
+    }
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "dob": "1993-12-06",
+    "debutDate": "2016-01-23",
+    "birthplace": "Ahmedabad, India",
+    "height": "5 ft 9 in",
+    "jerseyNumber": 93,
+    "teams": ["India", "Gujarat", "Mumbai Indians"],
+    "nationality": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 89, "innings": 27, "runs": 133, "average": 7.82, "strikeRate": 61.86, "highestScore": "16", "hundreds": 0, "fifties": 0, "sixes": 2, "fours": 14, "ducks": 7 },
+        "test": { "matches": 36, "innings": 57, "runs": 307, "average": 7.30, "strikeRate": 47.96, "highestScore": "34*", "hundreds": 0, "fifties": 0, "sixes": 7, "fours": 33, "ducks": 6 },
+        "t20i": { "matches": 62, "innings": 11, "runs": 22, "average": 5.50, "strikeRate": 84.61, "highestScore": "7", "hundreds": 0, "fifties": 0, "sixes": 0, "fours": 2, "ducks": 3 },
+        "ipl": { "matches": 133, "innings": 29, "runs": 70, "average": 5.83, "strikeRate": 104.47, "highestScore": "16*", "hundreds": 0, "fifties": 0, "sixes": 3, "fours": 6, "ducks": 5 }
+      },
+      "bowling": {
+        "odi": { "matches": 89, "innings": 88, "wickets": 149, "bestFigure": "6/19", "economy": 4.57, "average": 23.46, "fiveWicketHauls": 3, "threeWicketHauls": 10, "tenWicketHauls": 0, "maidenOvers": 46, "avgBowlingSpeed": 142 },
+        "test": { "matches": 36, "innings": 69, "wickets": 159, "bestFigure": "9/110", "economy": 2.71, "average": 21.25, "fiveWicketHauls": 10, "threeWicketHauls": 15, "tenWicketHauls": 1, "maidenOvers": 221, "avgBowlingSpeed": 142 },
+        "t20i": { "matches": 62, "innings": 61, "wickets": 74, "bestFigure": "3/11", "economy": 6.55, "average": 19.66, "fiveWicketHauls": 0, "threeWicketHauls": 7, "tenWicketHauls": 0, "maidenOvers": 9, "avgBowlingSpeed": 142 },
+        "ipl": { "matches": 133, "innings": 133, "wickets": 165, "bestFigure": "5/10", "economy": 7.30, "average": 22.56, "fiveWicketHauls": 1, "threeWicketHauls": 15, "tenWicketHauls": 0, "maidenOvers": 9, "avgBowlingSpeed": 142 }
+      }
+    }
+  },
+  {
+    "name": "Sachin Tendulkar",
+    "dob": "1973-04-24",
+    "debutDate": "1989-11-15",
+    "birthplace": "Mumbai, India",
+    "height": "5 ft 5 in",
+    "jerseyNumber": 10,
+    "teams": ["India", "Mumbai", "Mumbai Indians"],
+    "nationality": "India",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 463, "innings": 452, "runs": 18426, "average": 44.83, "strikeRate": 86.23, "highestScore": "200*", "hundreds": 49, "fifties": 96, "sixes": 195, "fours": 2016, "ducks": 20 },
+        "test": { "matches": 200, "innings": 329, "runs": 15921, "average": 53.78, "strikeRate": 54.04, "highestScore": "248*", "hundreds": 51, "fifties": 68, "sixes": 69, "fours": 2058, "ducks": 14 },
+        "t20i": { "matches": 1, "innings": 1, "runs": 10, "average": 10.00, "strikeRate": 83.33, "highestScore": "10", "hundreds": 0, "fifties": 0, "sixes": 0, "fours": 2, "ducks": 0 },
+        "ipl": { "matches": 78, "innings": 78, "runs": 2334, "average": 34.83, "strikeRate": 119.81, "highestScore": "100*", "hundreds": 1, "fifties": 13, "sixes": 29, "fours": 295, "ducks": 4 }
+      },
+      "bowling": {
+        "odi": { "matches": 463, "innings": 270, "wickets": 154, "bestFigure": "5/32", "economy": 5.10, "average": 44.48, "fiveWicketHauls": 2, "threeWicketHauls": 6, "tenWicketHauls": 0, "maidenOvers": 37, "avgBowlingSpeed": 90 },
+        "test": { "matches": 200, "innings": 145, "wickets": 46, "bestFigure": "3/10", "economy": 3.52, "average": 54.17, "fiveWicketHauls": 0, "threeWicketHauls": 2, "tenWicketHauls": 0, "maidenOvers": 69, "avgBowlingSpeed": 90 },
+        "t20i": { "matches": 1, "innings": 1, "wickets": 1, "bestFigure": "1/12", "economy": 6.00, "average": 12.00, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 90 },
+        "ipl": { "matches": 78, "innings": 6, "wickets": 0, "bestFigure": "-", "economy": 9.00, "average": null, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 90 }
+      }
+    }
+  },
+  {
+    "name": "Steve Smith",
+    "dob": "1989-06-02",
+    "debutDate": "2010-02-05",
+    "birthplace": "Sydney, Australia",
+    "height": "5 ft 9 in",
+    "jerseyNumber": 49,
+    "teams": ["Australia", "New South Wales", "Sydney Sixers"],
+    "nationality": "Australia",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 158, "innings": 144, "runs": 5450, "average": 44.30, "strikeRate": 87.72, "highestScore": "164", "hundreds": 12, "fifties": 33, "sixes": 83, "fours": 490, "ducks": 9 },
+        "test": { "matches": 112, "innings": 203, "runs": 9791, "average": 56.92, "strikeRate": 53.68, "highestScore": "239", "hundreds": 32, "fifties": 41, "sixes": 55, "fours": 1046, "ducks": 10 },
+        "t20i": { "matches": 67, "innings": 55, "runs": 1096, "average": 25.48, "strikeRate": 125.54, "highestScore": "90", "hundreds": 0, "fifties": 5, "sixes": 29, "fours": 88, "ducks": 3 },
+        "ipl": { "matches": 103, "innings": 93, "runs": 2485, "average": 34.51, "strikeRate": 128.09, "highestScore": "101", "hundreds": 1, "fifties": 11, "sixes": 60, "fours": 223, "ducks": 2 }
+      },
+      "bowling": {
+        "odi": { "matches": 158, "innings": 61, "wickets": 30, "bestFigure": "3/16", "economy": 5.48, "average": 45.96, "fiveWicketHauls": 0, "threeWicketHauls": 1, "tenWicketHauls": 0, "maidenOvers": 4, "avgBowlingSpeed": 95 },
+        "test": { "matches": 112, "innings": 79, "wickets": 19, "bestFigure": "3/18", "economy": 3.99, "average": 52.84, "fiveWicketHauls": 0, "threeWicketHauls": 1, "tenWicketHauls": 0, "maidenOvers": 14, "avgBowlingSpeed": 95 },
+        "t20i": { "matches": 67, "innings": 23, "wickets": 19, "bestFigure": "2/15", "economy": 8.44, "average": 24.21, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 95 },
+        "ipl": { "matches": 103, "innings": 18, "wickets": 1, "bestFigure": "1/19", "economy": 8.79, "average": 158.00, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 95 }
+      }
+    }
+  },
+  {
+    "name": "Kane Williamson",
+    "dob": "1990-08-08",
+    "debutDate": "2010-08-10",
+    "birthplace": "Tauranga, New Zealand",
+    "height": "5 ft 8 in",
+    "jerseyNumber": 22,
+    "teams": ["New Zealand", "Northern Districts", "Gujarat Titans"],
+    "nationality": "New Zealand",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 165, "innings": 157, "runs": 6810, "average": 48.64, "strikeRate": 81.51, "highestScore": "148", "hundreds": 13, "fifties": 45, "sixes": 62, "fours": 634, "ducks": 8 },
+        "test": { "matches": 100, "innings": 176, "runs": 8743, "average": 55.33, "strikeRate": 51.57, "highestScore": "251", "hundreds": 32, "fifties": 34, "sixes": 21, "fours": 971, "ducks": 11 },
+        "t20i": { "matches": 87, "innings": 85, "runs": 2464, "average": 33.29, "strikeRate": 123.58, "highestScore": "95", "hundreds": 0, "fifties": 17, "sixes": 56, "fours": 235, "ducks": 3 },
+        "ipl": { "matches": 78, "innings": 77, "runs": 2129, "average": 35.48, "strikeRate": 125.90, "highestScore": "89", "hundreds": 0, "fifties": 18, "sixes": 64, "fours": 183, "ducks": 2 }
+      },
+      "bowling": {
+        "odi": { "matches": 165, "innings": 59, "wickets": 38, "bestFigure": "2/22", "economy": 5.46, "average": 40.50, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 1, "avgBowlingSpeed": 88 },
+        "test": { "matches": 100, "innings": 78, "wickets": 30, "bestFigure": "4/44", "economy": 3.69, "average": 44.53, "fiveWicketHauls": 0, "threeWicketHauls": 1, "tenWicketHauls": 0, "maidenOvers": 20, "avgBowlingSpeed": 88 },
+        "t20i": { "matches": 87, "innings": 10, "wickets": 4, "bestFigure": "1/4", "economy": 8.35, "average": 41.75, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 88 },
+        "ipl": { "matches": 78, "innings": 2, "wickets": 0, "bestFigure": "-", "economy": 11.00, "average": null, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 88 }
+      }
+    }
+  },
+  {
+    "name": "Ben Stokes",
+    "dob": "1991-06-04",
+    "debutDate": "2011-08-25",
+    "birthplace": "Christchurch, New Zealand",
+    "height": "6 ft 0 in",
+    "jerseyNumber": 55,
+    "teams": ["England", "Durham", "Chennai Super Kings"],
+    "nationality": "England",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 114, "innings": 102, "runs": 3159, "average": 38.99, "strikeRate": 94.69, "highestScore": "182", "hundreds": 4, "fifties": 22, "sixes": 98, "fours": 273, "ducks": 7 },
+        "test": { "matches": 103, "innings": 186, "runs": 6319, "average": 36.31, "strikeRate": 59.44, "highestScore": "258", "hundreds": 13, "fifties": 31, "sixes": 128, "fours": 752, "ducks": 12 },
+        "t20i": { "matches": 43, "innings": 35, "runs": 585, "average": 20.17, "strikeRate": 133.82, "highestScore": "52*", "hundreds": 0, "fifties": 1, "sixes": 22, "fours": 43, "ducks": 2 },
+        "ipl": { "matches": 45, "innings": 44, "runs": 935, "average": 24.61, "strikeRate": 132.57, "highestScore": "107*", "hundreds": 2, "fifties": 2, "sixes": 32, "fours": 78, "ducks": 3 }
+      },
+      "bowling": {
+        "odi": { "matches": 114, "innings": 91, "wickets": 74, "bestFigure": "5/61", "economy": 6.05, "average": 42.39, "fiveWicketHauls": 1, "threeWicketHauls": 6, "tenWicketHauls": 0, "maidenOvers": 10, "avgBowlingSpeed": 135 },
+        "test": { "matches": 103, "innings": 169, "wickets": 203, "bestFigure": "6/22", "economy": 3.35, "average": 32.04, "fiveWicketHauls": 5, "threeWicketHauls": 15, "tenWicketHauls": 0, "maidenOvers": 198, "avgBowlingSpeed": 135 },
+        "t20i": { "matches": 43, "innings": 38, "wickets": 26, "bestFigure": "3/26", "economy": 8.39, "average": 33.03, "fiveWicketHauls": 0, "threeWicketHauls": 1, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 135 },
+        "ipl": { "matches": 45, "innings": 39, "wickets": 28, "bestFigure": "3/15", "economy": 8.64, "average": 35.11, "fiveWicketHauls": 0, "threeWicketHauls": 2, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 135 }
+      }
+    }
+  },
+  {
+    "name": "Babar Azam",
+    "dob": "1994-10-15",
+    "debutDate": "2015-05-31",
+    "birthplace": "Lahore, Pakistan",
+    "height": "5 ft 11 in",
+    "jerseyNumber": 56,
+    "teams": ["Pakistan", "Karachi Kings", "Peshawar Zalmi"],
+    "nationality": "Pakistan",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "stats": {
+      "batting": {
+        "odi": { "matches": 121, "innings": 118, "runs": 5819, "average": 57.04, "strikeRate": 89.12, "highestScore": "158", "hundreds": 19, "fifties": 33, "sixes": 62, "fours": 551, "ducks": 5 },
+        "test": { "matches": 54, "innings": 98, "runs": 4025, "average": 45.73, "strikeRate": 54.83, "highestScore": "196", "hundreds": 9, "fifties": 28, "sixes": 23, "fours": 479, "ducks": 7 },
+        "t20i": { "matches": 123, "innings": 116, "runs": 4145, "average": 41.03, "strikeRate": 130.22, "highestScore": "122", "hundreds": 3, "fifties": 36, "sixes": 68, "fours": 444, "ducks": 7 },
+        "ipl": { "matches": 0, "innings": 0, "runs": 0, "average": 0, "strikeRate": 0, "highestScore": "0", "hundreds": 0, "fifties": 0, "sixes": 0, "fours": 0, "ducks": 0 }
+      },
+      "bowling": {
+        "odi": { "matches": 121, "innings": 1, "wickets": 0, "bestFigure": "-", "economy": 9.00, "average": null, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 85 },
+        "test": { "matches": 54, "innings": 4, "wickets": 2, "bestFigure": "1/1", "economy": 1.71, "average": 3.00, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 1, "avgBowlingSpeed": 85 },
+        "t20i": { "matches": 123, "innings": 0, "wickets": 0, "bestFigure": "-", "economy": 0, "average": null, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 85 },
+        "ipl": { "matches": 0, "innings": 0, "wickets": 0, "bestFigure": "-", "economy": 0, "average": 0, "fiveWicketHauls": 0, "threeWicketHauls": 0, "tenWicketHauls": 0, "maidenOvers": 0, "avgBowlingSpeed": 85 }
+      }
+    }
+  }
+]

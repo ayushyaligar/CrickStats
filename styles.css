@@ -1,0 +1,114 @@
+/* === styles.css === */
+
+/* --- Google Font & Global Variables --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --primary-color: #0d47a1; /* Deep Blue */
+    --secondary-color: #1976d2; /* Lighter Blue */
+    --accent-color: #ffab00; /* Amber/Gold */
+    --bg-color: #ffffff;
+    --text-color: #0a0a0a;
+    --card-bg: #ffffff79;
+    --border-color: #e0e0e0d8;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* --- General Body & Typography --- */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Header & Search --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 2rem;
+}
+.main-header h1 { color: var(--primary-color); font-size: 2.5em; margin: 0; }
+#search { width: 100%; padding: 15px; font-size: 1rem; border-radius: var(--border-radius); border: 1px solid var(--border-color); margin-bottom: 1rem; box-sizing: border-box; transition: box-shadow 0.2s; }
+#search:focus { outline: none; box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.3); border-color: var(--secondary-color); }
+
+/* --- Player List --- */
+#playerList { list-style-type: none; padding: 0; margin: 0; }
+#playerList li { background-color: var(--card-bg); padding: 1.25rem 1.5rem; border-radius: var(--border-radius); margin-bottom: 1rem; box-shadow: var(--box-shadow); cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease; font-size: 1.1rem; font-weight: 600; }
+#playerList li:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); }
+.player-team { font-size: 0.9em; color: #606770; font-weight: 400; margin-left: 0.5rem; }
+
+/* --- Daily Content Grid --- */
+.daily-content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; }
+.info-box { background-color: var(--card-bg); border-radius: var(--border-radius); padding: 1.5rem; box-shadow: var(--box-shadow); display: flex; flex-direction: column; }
+.info-box h2 { margin-top: 0; color: var(--primary-color); font-size: 1.25em; border-bottom: 2px solid #e3f2fd; padding-bottom: 0.75rem; margin-bottom: 1rem; }
+.trivia-box { grid-column: 1 / -1; }
+.trivia-options li { background-color: #f0f2f5; margin-bottom: 0.75rem; padding: 0.75rem; border-radius: 8px; cursor: pointer; transition: all 0.2s; border: 2px solid transparent; }
+.trivia-options li:hover { background-color: #e3f2fd; border-color: var(--secondary-color); }
+.trivia-options li.correct { background-color: #dcfce7; border-color: #10b981; font-weight: bold; }
+.trivia-options li.incorrect { background-color: #fecaca; border-color: #ef4444; font-weight: bold; }
+
+/* --- Rankings Button & Modal --- */
+.rankings-button { background-color: var(--primary-color); color: white; border: none; padding: 0.75rem 1.5rem; font-size: 1rem; font-weight: 600; border-radius: var(--border-radius); cursor: pointer; transition: all 0.3s; }
+.rankings-button:hover { background-color: var(--secondary-color); transform: translateY(-2px); }
+.modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0); display: none; justify-content: center; align-items: center; z-index: 1000; backdrop-filter: blur(5 px);}
+.modal-content { background-color: var(--card-bg); padding: 2rem; border-radius: var(--border-radius); width: 90%; max-width: 1000px; max-height: 90vh; overflow-y: auto; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.modal-close { position: absolute; top: 1rem; right: 1.5rem; font-size: 2em; font-weight: bold; cursor: pointer; color: #aaa; line-height: 1; }
+.modal-close:hover { color: #333; }
+.rankings-container h2 { text-align: center; color: var(--primary-color); }
+.rankings-tabs { display: flex; justify-content: center; gap: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+.rankings-tab { padding: 0.5rem 1rem; border-radius: 8px; cursor: pointer; font-weight: 600; border: 2px solid transparent; }
+.rankings-tab.active { background-color: #e3f2fd; color: var(--primary-color); border-color: var(--secondary-color); }
+.rankings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.ranking-column h3 { text-align: center; color: var(--secondary-color); }
+.ranking-list li { display: flex; align-items: center; padding: 0.5rem; border-bottom: 1px solid #f0f2f5; }
+.rank { font-weight: bold; width: 30px; color: var(--primary-color); }
+.name { flex-grow: 1; }
+.rating { font-style: italic; color: #555; }
+
+/* --- Player Profile Page Specifics (UPDATED) --- */
+.player-header { background: var(--card-bg); padding: 2rem; border-radius: var(--border-radius); margin-bottom: 1.5rem; box-shadow: var(--box-shadow); }
+.player-header h1 { font-size: 2.5em; color: var(--primary-color); margin: 0; }
+.player-header h2 { font-size: 1.2em; color: #606770; font-weight: normal; margin: 0; }
+.content-card { background-color: var(--card-bg); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--box-shadow); margin-bottom: 1.5rem; }
+.card-title { margin-top: 0; font-size: 1.5em; color: var(--primary-color); border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem; margin-bottom: 1.5rem; }
+
+/* UPDATED info-grid for a simpler list-style layout */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 2rem; /* Vertical and horizontal gap */
+}
+.info-item {
+    /* Removing the "box" styles */
+    background-color: transparent;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+}
+.info-item .label {
+    display: block;
+    font-size: 0.9em;
+    color: #606770;
+    margin-bottom: 0.25rem;
+}
+.info-item .value {
+    font-size: 1.1em;
+    font-weight: 600;
+}
+.info-item.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Career Stats Grid (Unchanged) */
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.stat-card { background-color: #f4f7f9; padding: 1rem; border-radius: 8px; text-align: center; }
+.stat-card .value { font-size: 1.8em; font-weight: bold; color: var(--text-color); }
+.stat-card .label { font-size: 0.9em; color: #606770; }

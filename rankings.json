@@ -1,0 +1,162 @@
+{
+  "men": {
+    "team": {
+      "test": [
+        { "rank": 1, "name": "Australia", "rating": 124 },
+        { "rank": 2, "name": "South Africa", "rating": 115 },
+        { "rank": 3, "name": "England", "rating": 113 },
+        { "rank": 4, "name": "India", "rating": 105 },
+        { "rank": 5, "name": "New Zealand", "rating": 95 }
+      ],
+      "odi": [
+        { "rank": 1, "name": "India", "rating": 124 },
+        { "rank": 2, "name": "New Zealand", "rating": 109 },
+        { "rank": 3, "name": "Australia", "rating": 109 },
+        { "rank": 4, "name": "Pakistan", "rating": 104 },
+        { "rank": 5, "name": "Sri Lanka", "rating": 103 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "India", "rating": 271 },
+        { "rank": 2, "name": "Australia", "rating": 262 },
+        { "rank": 3, "name": "England", "rating": 257 },
+        { "rank": 4, "name": "New Zealand", "rating": 251 },
+        { "rank": 5, "name": "South Africa", "rating": 244 }
+      ]
+    },
+    "batsman": {
+      "test": [
+        { "rank": 1, "name": "Joe Root", "rating": 888 },
+        { "rank": 2, "name": "Kane Williamson", "rating": 867 },
+        { "rank": 3, "name": "Harry Brook", "rating": 862 },
+        { "rank": 4, "name": "Steve Smith", "rating": 816 },
+        { "rank": 5, "name": "Yashasvi Jaiswal", "rating": 801 }
+      ],
+      "odi": [
+        { "rank": 1, "name": "Shubman Gill", "rating": 784 },
+        { "rank": 2, "name": "Babar Azam", "rating": 766 },
+        { "rank": 3, "name": "Rohit Sharma", "rating": 756 },
+        { "rank": 4, "name": "Virat Kohli", "rating": 736 },
+        { "rank": 5, "name": "Daryl Mitchell", "rating": 720 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Travis Head", "rating": 856 },
+        { "rank": 2, "name": "Abhishek Sharma", "rating": 829 },
+        { "rank": 3, "name": "Tilak Varma", "rating": 804 },
+        { "rank": 4, "name": "Phil Salt", "rating": 791 },
+        { "rank": 5, "name": "Jos Buttler", "rating": 772 }
+      ]
+    },
+    "bowler": {
+      "test": [
+        { "rank": 1, "name": "Jasprit Bumrah", "rating": 901 },
+        { "rank": 2, "name": "Kagiso Rabada", "rating": 851 },
+        { "rank": 3, "name": "Pat Cummins", "rating": 838 },
+        { "rank": 4, "name": "Josh Hazlewood", "rating": 815 },
+        { "rank": 5, "name": "Noman Ali", "rating": 806 }
+      ],
+      "odi": [
+        { "rank": 1, "name": "Maheesh Theekshana", "rating": 671 },
+        { "rank": 2, "name": "Kuldeep Yadav", "rating": 650 },
+        { "rank": 3, "name": "Keshav Maharaj", "rating": 648 },
+        { "rank": 4, "name": "Bernard Scholtz", "rating": 644 },
+        { "rank": 5, "name": "Rashid Khan", "rating": 640 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Jacob Duffy", "rating": 723 },
+        { "rank": 2, "name": "Adil Rashid", "rating": 710 },
+        { "rank": 3, "name": "Varun Chakaravarthy", "rating": 706 },
+        { "rank": 4, "name": "Akeal Hosein", "rating": 697 },
+        { "rank": 5, "name": "Adam Zampa", "rating": 694 }
+      ]
+    },
+    "allrounder": {
+      "test": [
+        { "rank": 1, "name": "Ravindra Jadeja", "rating": 409 },
+        { "rank": 2, "name": "Mehidy Hasan Miraz", "rating": 305 },
+        { "rank": 3, "name": "Wiaan Mulder", "rating": 284 },
+        { "rank": 4, "name": "Pat Cummins", "rating": 270 },
+        { "rank": 5, "name": "Marco Jansen", "rating": 269 }
+      ],
+      "odi": [
+        { "rank": 1, "name": "Azmatullah Omarzai", "rating": 296 },
+        { "rank": 2, "name": "Mohammad Nabi", "rating": 292 },
+        { "rank": 3, "name": "Sikandar Raza", "rating": 290 },
+        { "rank": 4, "name": "Michael Bracewell", "rating": 249 },
+        { "rank": 5, "name": "Mitchell Santner", "rating": 246 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Hardik Pandya", "rating": 252 },
+        { "rank": 2, "name": "Marcus Stoinis", "rating": 210 },
+        { "rank": 3, "name": "Dipendra Singh Airee", "rating": 209 },
+        { "rank": 4, "name": "Mohammad Nabi", "rating": 207 },
+        { "rank": 5, "name": "Romario Shepherd", "rating": 204 }
+      ]
+    }
+  },
+  "women": {
+    "team": {
+      "odi": [
+        { "rank": 1, "name": "Australia", "rating": 167 },
+        { "rank": 2, "name": "England", "rating": 128 },
+        { "rank": 3, "name": "India", "rating": 122 },
+        { "rank": 4, "name": "New Zealand", "rating": 96 },
+        { "rank": 5, "name": "South Africa", "rating": 90 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Australia", "rating": 299 },
+        { "rank": 2, "name": "England", "rating": 277 },
+        { "rank": 3, "name": "India", "rating": 263 },
+        { "rank": 4, "name": "New Zealand", "rating": 253 },
+        { "rank": 5, "name": "South Africa", "rating": 241 }
+      ]
+    },
+    "batsman": {
+      "odi": [
+        { "rank": 1, "name": "Smriti Mandhana", "rating": 727 },
+        { "rank": 2, "name": "Laura Wolvaardt", "rating": 725 },
+        { "rank": 3, "name": "Natalie Sciver-Brunt", "rating": 710 },
+        { "rank": 4, "name": "Ellyse Perry", "rating": 684 },
+        { "rank": 5, "name": "Amy Jones", "rating": 682 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Beth Mooney", "rating": 794 },
+        { "rank": 2, "name": "Hayley Matthews", "rating": 774 },
+        { "rank": 3, "name": "Smriti Mandhana", "rating": 767 },
+        { "rank": 4, "name": "Tahlia McGrath", "rating": 757 },
+        { "rank": 5, "name": "Laura Wolvaardt", "rating": 731 }
+      ]
+    },
+    "bowler": {
+      "odi": [
+        { "rank": 1, "name": "Sophie Ecclestone", "rating": 776 },
+        { "rank": 2, "name": "Ash Gardner", "rating": 724 },
+        { "rank": 3, "name": "Megan Schutt", "rating": 696 },
+        { "rank": 4, "name": "Deepti Sharma", "rating": 655 },
+        { "rank": 5, "name": "Kim Garth", "rating": 647 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Sadia Iqbal", "rating": 746 },
+        { "rank": 2, "name": "Annabel Sutherland", "rating": 736 },
+        { "rank": 3, "name": "Deepti Sharma", "rating": 732 },
+        { "rank": 4, "name": "Sophie Ecclestone", "rating": 727 },
+        { "rank": 5, "name": "Lauren Bell", "rating": 714 }
+      ]
+    },
+    "allrounder": {
+      "odi": [
+        { "rank": 1, "name": "Ash Gardner", "rating": 470 },
+        { "rank": 2, "name": "Hayley Matthews", "rating": 420 },
+        { "rank": 3, "name": "Marizanne Kapp", "rating": 404 },
+        { "rank": 4, "name": "Deepti Sharma", "rating": 372 },
+        { "rank": 5, "name": "Amelia Kerr", "rating": 338 }
+      ],
+      "t20i": [
+        { "rank": 1, "name": "Hayley Matthews", "rating": 505 },
+        { "rank": 2, "name": "Amelia Kerr", "rating": 434 },
+        { "rank": 3, "name": "Deepti Sharma", "rating": 387 },
+        { "rank": 4, "name": "Ash Gardner", "rating": 372 },
+        { "rank": 5, "name": "Chamari Athapaththu", "rating": 361 }
+      ]
+    }
+  }
+}

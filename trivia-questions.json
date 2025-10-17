@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Who scored the highest individual score in a One Day International?",
+    "options": ["Sachin Tendulkar", "Virender Sehwag", "Rohit Sharma", "Chris Gayle"],
+    "answer": 2
+  },
+  {
+    "question": "Which bowler has taken the most wickets in Test cricket history?",
+    "options": ["Shane Warne", "Anil Kumble", "James Anderson", "Muttiah Muralitharan"],
+    "answer": 3
+  },
+  {
+    "question": "In which year did India win its first Cricket World Cup?",
+    "options": ["1979", "1983", "1987", "2011"],
+    "answer": 1
+  },
+  {
+    "question": "Who is known as the 'Sultan of Swing'?",
+    "options": ["Wasim Akram", "Kapil Dev", "Glenn McGrath", "James Anderson"],
+    "answer": 0
+  },
+  {
+    "question": "What is the term for a score of 111 in cricket?",
+    "options": ["Spectacles", "A Pair", "The Devil's Number", "Nelson"],
+    "answer": 3
+  },
+  {
+    "question": "Which country won the inaugural T20 World Cup in 2007?",
+    "options": ["Pakistan", "Australia", "England", "India"],
+    "answer": 3
+  },
+  {
+    "question": "How many ways can a batsman be dismissed according to the Laws of Cricket?",
+    "options": ["8", "9", "10", "11"],
+    "answer": 2
+  },
+  {
+    "question": "What is the nickname of the bowler who delivered the 'Ball of the Century'?",
+    "options": ["Warnie", "Murali", "Kumble", "Saqlain"],
+    "answer": 0
+  },
+  {
+    "question": "The 'Ashes' series is played between which two countries?",
+    "options": ["India & Pakistan", "Australia & England", "South Africa & New Zealand", "West Indies & India"],
+    "answer": 1
+  },
+  {
+    "question": "Who was the first cricketer to be given out by a third umpire?",
+    "options": ["Sachin Tendulkar", "Javed Miandad", "Brian Lara", "Steve Waugh"],
+    "answer": 0
+  }
+]

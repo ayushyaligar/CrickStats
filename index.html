@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrickStats</title>
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CrickStats</title>
+    
+    <!-- LINK the dark stylesheet here -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- UPDATED Header Section -->
+    <header class="main-header">
+        <h1>CrickStats</h1>
+        <button id="view-rankings-btn" class="rankings-button">View ICC Rankings</button>
+    </header>
+
+    <input type="text" id="search" placeholder="Search player">
+    <ul id="playerList"></ul>
+
+    <div class="daily-content-grid">
+        <div class="info-box">
+            <h2>On This Day</h2>
+            <p id="otd-content">Loading...</p>
+        </div>
+        <div class="info-box">
+            <h2>Fun Fact</h2>
+            <p id="fact-content">Loading...</p>
+        </div>
+        <div class="info-box trivia-box">
+            <h2>Daily Trivia</h2>
+            <p id="trivia-question">Loading...</p>
+            <ul class="trivia-options" id="trivia-options"></ul>
+        </div>
+    </div>
+
+    <!-- Rankings Modal HTML (Unchanged) -->
+    <div id="rankings-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span id="modal-close-btn" class="modal-close">&times;</span>
+            <div class="rankings-container">
+                <h2>ICC Player & Team Rankings</h2>
+                <div class="rankings-tabs" id="gender-tabs">
+                    <div class="rankings-tab active" data-gender="men">Men</div>
+                    <div class="rankings-tab" data-gender="women">Women</div>
+                </div>
+                <div class="rankings-tabs" id="type-tabs">
+                    <div class="rankings-tab active" data-type="team">Team</div>
+                    <div class="rankings-tab" data-type="batsman">Batsman</div>
+                    <div class="rankings-tab" data-type="bowler">Bowler</div>
+                    <div class="rankings-tab" data-type="allrounder">All-Rounder</div>
+                </div>
+                <div class="rankings-grid">
+                    <div class="ranking-column">
+                        <h3>Test</h3>
+                        <ol class="ranking-list" id="test-rankings"></ol>
+                    </div>
+                    <div class="ranking-column">
+                        <h3>ODI</h3>
+                        <ol class="ranking-list" id="odi-rankings"></ol>
+                    </div>
+                    <div class="ranking-column">
+                        <h3>T20I</h3>
+                        <ol class="ranking-list" id="t20i-rankings"></ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

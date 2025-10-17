@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Details</title>
+    <!-- Links to the same central stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header container">
+        <a href="index.html" class="rankings-button" style="text-decoration: none;">← Back to Home</a>
+    </header>
+
+    <main class="container">
+        <!-- New Player Header Card -->
+        <section class="player-header">
+            <h1 id="playerName">Loading...</h1>
+            <h2 id="playerNationality"></h2>
+        </section>
+
+        <!-- New Player Information Card -->
+        <section class="content-card">
+            <h2 class="card-title">Player Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Age</span>
+                    <span id="playerAge" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Debut Age</span>
+                    <span id="playerDebutAge" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Height</span>
+                    <span id="playerHeight" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Jersey Number</span>
+                    <span id="playerJersey" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Date of Birth</span>
+                    <span id="playerDob" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Birthplace</span>
+                    <span id="playerBirthplace" class="value"></span>
+                </div>
+                <div class="info-item full-width">
+                    <span class="label">Teams Represented</span>
+                    <span id="playerTeams" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Batting Hand</span>
+                    <span id="playerBattingStyle" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Bowling Style</span>
+                    <span id="playerBowlingStyle" class="value"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Statistics Card -->
+        <section class="content-card">
+            <h2 class="card-title">Career Statistics</h2>
+            <div class="rankings-tabs" id="stats-type-tabs">
+                <div class="rankings-tab active" data-tab="batting">Batting</div>
+                <div class="rankings-tab" data-tab="bowling">Bowling</div>
+            </div>
+            <div class="rankings-tabs" id="stats-format-tabs">
+                <div class="rankings-tab active" data-format="odi">ODI</div>
+                <div class="rankings-tab" data-format="test">Test</div>
+                <div class="rankings-tab" data-format="t20i">T20I</div>
+                <div class="rankings-tab" data-format="ipl">IPL</div>
+            </div>
+            <div class="stats-grid" id="statsGrid">
+                <!-- Stat cards will be injected here -->
+            </div>
+        </section>
+    </main>
+    
+    <script src="player-details.js"></script>
+</body>
+</html>
